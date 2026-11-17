@@ -1,0 +1,38 @@
+{
+    "schema": 1,
+    "parameters": {
+        "framework": {
+            "name": "Ender API",
+            "locale": "fr",
+            "locales": [
+                "fr",
+                "en"
+            ]
+        }
+    },
+    "modules": [],
+    "services": {
+        "App\\Controller\\ApiController": {
+            "class": "App\\Controller\\ApiController",
+            "arguments": []
+        }
+    },
+    "commands": [],
+    "routes": {
+        "hello": {
+            "path": "/api/hello/{name}",
+            "controller": [
+                "App\\Controller\\ApiController",
+                "Hello"
+            ]
+        },
+        "health": {
+            "path": "/health/live",
+            "controller": [
+                "App\\Controller\\ApiController",
+                "Health"
+            ]
+        }
+    },
+    "environments": []
+}
